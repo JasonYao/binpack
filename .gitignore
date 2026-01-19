@@ -1,0 +1,6 @@
+# IDE ignores
+*.iml
+.idea
+
+# Dev ignores
+.python-version
